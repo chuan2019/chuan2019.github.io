@@ -307,7 +307,7 @@ Instance already running. Restarting...
 kill: No such process
 ```
 
-## Things that go wrong
+## Troubleshooting: symptoms, causes and fixes
 
 | Symptom | Cause | Fix |
 |---|---|---|
