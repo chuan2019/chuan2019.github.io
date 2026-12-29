@@ -159,7 +159,7 @@ Everything else stays as it was. The agent opens the groups that fit, and then l
 
 ### 2.3 Workers with their own context
 
-In the mode `hybrid`, the top-level agent is an orchestrator. Its system prompt is short:
+In the mode `hybrid`, the top-level agent is an orchestrator. This corresponds to what the architecture guide of Google Cloud [14] calls the coordinator pattern, in which a central agent splits a request and passes the parts to specialized agents. The difference is that the workers here share the same code, and only their skills differ. The system prompt of the orchestrator is short:
 
 ```
 You split a review into parts and pass each part to a worker. You do not judge anything
@@ -375,3 +375,4 @@ In this article, the question was what becomes of the single agent with skills w
 11. W. T. Piriyakulkij, R. Lawrence, A. Curth, S. Karmalkar, and N. Prasad. [Subagents vs Agent Skills: Executing Reusable Knowledge for Long-Horizon Agentic Tasks](https://arxiv.org/abs/2609.09233). arXiv:2609.09233, Sep 2026
 12. Anthropic. [Features overview](https://code.claude.com/docs/en/features-overview). Claude Code documentation
 13. [Agent Skills Specification](https://agentskills.io/specification)
+14. Google Cloud. [Choose a design pattern for your agentic AI system](https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system). Cloud Architecture Center
