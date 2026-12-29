@@ -352,7 +352,7 @@ Following [2] and [3], a gap between the two columns is to be expected only when
 
 The flat layout remains the right starting point, since it is the simplest one and works well for a few dozen skills. Before anything is restructured, it pays to make the descriptions of similar skills clearly different from each other, or to merge such skills.
 
-Groups are worth adding when the list of descriptions gets long, or when the evaluation shows wrong choices between skills of different areas. They cost one more step per task and nothing else, as Table 3 shows.
+Groups are worth adding when the list of descriptions gets long, or when the evaluation shows wrong choices between skills of different areas. They cost one more step per task and nothing else, as Table 3 shows. This option is easily overlooked. The guide of Google Cloud [14], for example, points to multi-agent systems when a single agent has to manage several distinct responsibilities, and does not discuss grouping the tools of one agent or searching among them.
 
 Workers are a different kind of change. They are justified when a part of a task brings a lot of material into the context, when parts are independent enough to run at the same time, or when the parts need different permissions. The calls of the orchestrator in section 2.4 run one after the other, but nothing is shared between the two workers, so they could run in parallel. The price is the number of model calls, and the fact that a worker only knows what the orchestrator tells it.
 
